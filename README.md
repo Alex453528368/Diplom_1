@@ -13,12 +13,19 @@
 - `praktikum` - пакет, содержащий код программы
 - `tests` - пакет, содержащий тесты, разделенные по классам. Например, `bun_test.py`, `burger_test.py` и т.д.
 
-### Запуск автотестов
-
-**Установка зависимостей**
-
-> `$ pip install -r requirements.txt`
-
-**Запуск автотестов и создание HTML-отчета о покрытии**
-
->  `$ pytest --cov=praktikum --cov-report=html`
+### Установка зависимостей
+```
+pip install -r requirements.txt
+```
+### Запустить все тесты
+```
+pytest -v 
+```
+### Оценка покрытия
+```
+pytest --cov=praktikum
+```
+### Подробная оценка покрытия, после запуска смотреть файл [index.html](htmlcov/index.html)
+```
+pytest --cov=praktikum --cov-report=html
+```
